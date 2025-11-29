@@ -9,4 +9,11 @@ export default defineSchema({
   numbers: defineTable({
     value: v.number(),
   }),
+
+  meals: defineTable({
+    userId: v.string(),
+    createdAtDisplay: v.string(),
+    isComplete: v.boolean(),
+    generatedMeals: v.optional(v.string())
+  })
 });
